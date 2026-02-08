@@ -1,0 +1,10 @@
+{
+    "name": "app",
+    "version": "1.0.0",
+    "type": "commonjs",
+    "main": "index.js",
+    "dependencies": {
+      "mid-lib": "file:../packages/mid-lib/mid-lib-1.0.0.tgz"
+    }
+  }
+  

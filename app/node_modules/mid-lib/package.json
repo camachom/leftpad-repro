@@ -1,0 +1,9 @@
+{
+    "name": "mid-lib",
+    "version": "1.0.0",
+    "main": "index.js",
+    "dependencies": {
+      "tiny-pad": "file:../tiny-pad/tiny-pad-1.0.0.tgz"
+    }
+  }
+  
